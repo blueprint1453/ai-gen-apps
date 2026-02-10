@@ -1,0 +1,132 @@
+.card-selector {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.selector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.selector-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--color-text-primary);
+}
+
+.selector-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.selection-info {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  padding: var(--spacing-xs) var(--spacing-md);
+  background: var(--color-background);
+  border-radius: var(--radius-sm);
+}
+
+.group-toggle {
+  display: flex;
+  gap: var(--spacing-xs);
+  background: var(--color-background);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.group-toggle button {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: all 0.3s ease;
+}
+
+.group-toggle button:hover {
+  background: var(--color-surface);
+}
+
+.group-toggle button.active {
+  background: var(--color-primary);
+  color: white;
+}
+
+.selector-content {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+/* 按花色分组 */
+.cards-by-suit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.suit-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.suit-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+/* 按点数分组 */
+.cards-by-rank {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.rank-group {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.rank-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  min-width: 30px;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .selector-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .selector-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .selector-content {
+    max-height: 400px;
+  }
+}
