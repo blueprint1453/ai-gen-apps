@@ -9,6 +9,7 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
       '@color-art': path.resolve(__dirname, './src/apps/color-art'),
       '@poker-master': path.resolve(__dirname, './src/apps/poker-master'),
+      '@baby-name': path.resolve(__dirname, './src/apps/baby-name'),
     },
   },
   server: {

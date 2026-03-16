@@ -1,0 +1,57 @@
+.history { padding-bottom: 40px; }
+
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.title { font-family: var(--bn-font-display); font-size: 24px; color: var(--bn-primary); letter-spacing: 4px; margin: 0; }
+.headerActions { display: flex; align-items: center; gap: 16px; }
+.count { font-size: 13px; color: var(--bn-text-light); }
+.clearBtn { padding: 6px 14px; border: 1px solid var(--bn-primary-light); border-radius: var(--bn-radius-sm); background: transparent; color: var(--bn-primary-light); font-size: 12px; cursor: pointer; transition: var(--bn-transition); }
+.clearBtn:hover { background: var(--bn-primary-light); color: #fff; font-weight: 600; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+.list { display: flex; flex-direction: column; gap: 12px; }
+
+.card { background: var(--bn-bg-card); border: 1px solid var(--bn-border-light); border-radius: var(--bn-radius-md); overflow: hidden; transition: var(--bn-transition); }
+.card:hover { box-shadow: var(--bn-shadow-sm); }
+
+.cardHeader { display: flex; align-items: center; gap: 16px; padding: 16px 20px; cursor: pointer; transition: var(--bn-transition); }
+.cardHeader:hover { background: var(--bn-bg-secondary); }
+
+.cardInfo { display: flex; flex-direction: column; gap: 2px; min-width: 140px; }
+.cardDate { font-size: 12px; color: var(--bn-text-light); }
+.cardSummary { font-size: 14px; color: var(--bn-text-secondary); font-weight: 500; }
+
+.cardNames { display: flex; gap: 8px; flex-wrap: wrap; flex: 1; }
+.nameTag { padding: 3px 10px; background: var(--bn-bg-secondary); border: 1px solid var(--bn-border-light); border-radius: 20px; font-family: var(--bn-font-display); font-size: 13px; color: var(--bn-primary); letter-spacing: 2px; }
+
+.cardRight { display: flex; align-items: center; gap: 8px; }
+.expandIcon { font-size: 10px; color: var(--bn-text-light); }
+.deleteBtn { width: 28px; height: 28px; border: none; border-radius: 50%; background: transparent; font-size: 14px; cursor: pointer; transition: var(--bn-transition); }
+.deleteBtn:hover { background: rgba(139, 37, 0, 0.08); }
+
+.detail { padding: 0 20px 20px; border-top: 1px dashed var(--bn-border-light); }
+
+.detailItem { padding: 16px 0; border-bottom: 1px solid var(--bn-border-light); }
+.detailItem:last-child { border-bottom: none; }
+
+.detailTop { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.detailName { font-family: var(--bn-font-display); font-size: 18px; color: var(--bn-primary); letter-spacing: 3px; margin: 0; }
+.detailPinyin { font-size: 12px; color: var(--bn-text-light); }
+.favBtn { margin-left: auto; padding: 4px 12px; border: 1px solid var(--bn-border-light); border-radius: 20px; background: white; color: var(--bn-text-light); font-size: 12px; cursor: pointer; transition: var(--bn-transition); }
+.favBtn:hover { border-color: var(--bn-secondary); color: var(--bn-secondary); }
+
+.detailMeaning { font-size: 13px; color: var(--bn-text-secondary); line-height: 1.7; margin: 0 0 8px; }
+
+.detailMeta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--bn-text-light); }
+
+/* 空状态 */
+.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 400px; text-align: center; }
+.emptyIcon { font-size: 48px; margin-bottom: 16px; opacity: 0.3; }
+.emptyTitle { font-family: var(--bn-font-display); font-size: 22px; color: var(--bn-text-primary); margin: 0 0 8px; }
+.emptyText { color: var(--bn-text-light); font-size: 14px; margin-bottom: 24px; }
+.goHomeBtn { padding: 10px 28px; border: none; border-radius: var(--bn-radius-md); background: linear-gradient(135deg, var(--bn-primary), var(--bn-primary-light)); color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+@media (max-width: 768px) {
+  .header { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .cardHeader { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .cardRight { align-self: flex-end; }
+  .detailMeta { flex-direction: column; gap: 4px; }
+}

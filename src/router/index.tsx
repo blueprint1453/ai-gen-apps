@@ -11,6 +11,15 @@ import Shadows from '@color-art/pages/Shadows/Shadows';
 import Favorites from '@color-art/pages/Favorites/Favorites';
 import History from '@color-art/pages/History/History';
 
+// Baby Name 导入
+import BabyNameLayout from '@baby-name/components/Layout/Layout';
+import BabyNameHome from '@baby-name/pages/Home/Home';
+import BabyNameResult from '@baby-name/pages/Result/Result';
+import BabyNameFavorites from '@baby-name/pages/Favorites/Favorites';
+import BabyNameCompare from '@baby-name/pages/Compare/Compare';
+import BabyNameHistory from '@baby-name/pages/History/History';
+import BabyNameChat from '@baby-name/pages/Chat/Chat';
+
 // Poker Master 导入
 import PokerLayout from '@poker-master/components/Layout/Layout';
 import PokerHome from '@poker-master/pages/Home/Home';
@@ -57,6 +66,36 @@ export const router = createBrowserRouter([
       {
         path: 'history',
         element: <History />,
+      },
+    ],
+  },
+  {
+    path: '/baby-name',
+    element: <BabyNameLayout />,
+    children: [
+      {
+        index: true,
+        element: <BabyNameHome />,
+      },
+      {
+        path: 'result',
+        element: <BabyNameResult />,
+      },
+      {
+        path: 'favorites',
+        element: <BabyNameFavorites />,
+      },
+      {
+        path: 'compare',
+        element: <BabyNameCompare />,
+      },
+      {
+        path: 'history',
+        element: <BabyNameHistory />,
+      },
+      {
+        path: 'chat',
+        element: <BabyNameChat />,
       },
     ],
   },

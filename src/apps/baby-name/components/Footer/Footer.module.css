@@ -1,0 +1,50 @@
+.footer {
+  background: var(--bn-bg-dark);
+  border-top: 3px solid var(--bn-secondary);
+  margin-top: auto;
+}
+
+.footerContent {
+  text-align: center;
+}
+
+.decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.decorLine {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--bn-secondary),
+    transparent
+  );
+}
+
+.decorIcon {
+  color: var(--bn-secondary-light);
+  font-size: 20px;
+  opacity: 0.6;
+}
+
+.motto {
+  font-family: var(--bn-font-display);
+  color: var(--bn-secondary-light);
+  font-size: 14px;
+  letter-spacing: 6px;
+  margin-bottom: 8px;
+  opacity: 0.8;
+}
+
+.copyright {
+  color: var(--bn-text-light);
+  font-size: 12px;
+  opacity: 0.5;
+}

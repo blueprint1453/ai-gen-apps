@@ -1,0 +1,69 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- 背景渐变 -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+    <!-- 色彩应用 - 暖色渐变 -->
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316"/>
+      <stop offset="100%" style="stop-color:#ef4444"/>
+    </linearGradient>
+    <!-- 宝宝起名 - 粉色渐变 -->
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899"/>
+      <stop offset="100%" style="stop-color:#f43f5e"/>
+    </linearGradient>
+    <!-- 扑克大师 - 绿色渐变 -->
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <!-- 预留 - 蓝色渐变 -->
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#6366f1"/>
+    </linearGradient>
+    <!-- 光晕效果 -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- 圆角正方形底座 -->
+  <rect x="16" y="16" width="480" height="480" rx="96" ry="96" fill="url(#bg)"/>
+  
+  <!-- 内部光泽 -->
+  <rect x="16" y="16" width="480" height="240" rx="96" ry="96" fill="white" opacity="0.08"/>
+  
+  <!-- 四宫格应用方块 -->
+  <!-- 左上：Color Art 🎨 -->
+  <rect x="88" y="88" width="148" height="148" rx="28" ry="28" fill="url(#g1)" filter="url(#glow)"/>
+  <!-- 调色板图标 -->
+  <circle cx="136" cy="146" r="12" fill="white" opacity="0.9"/>
+  <circle cx="162" cy="126" r="10" fill="white" opacity="0.7"/>
+  <circle cx="190" cy="146" r="10" fill="white" opacity="0.7"/>
+  <circle cx="162" cy="172" r="10" fill="white" opacity="0.7"/>
+  
+  <!-- 右上：Baby Name 👶 -->
+  <rect x="276" y="88" width="148" height="148" rx="28" ry="28" fill="url(#g2)" filter="url(#glow)"/>
+  <!-- 星星图标代表美好祝愿 -->
+  <polygon points="350,124 358,148 384,148 363,162 370,186 350,172 330,186 337,162 316,148 342,148" fill="white" opacity="0.9"/>
+  
+  <!-- 左下：Poker Master 🃏 -->
+  <rect x="88" y="276" width="148" height="148" rx="28" ry="28" fill="url(#g3)" filter="url(#glow)"/>
+  <!-- 黑桃图标 -->
+  <path d="M162,308 C162,308 130,340 130,358 C130,372 142,380 154,374 L154,392 L170,392 L170,374 C182,380 194,372 194,358 C194,340 162,308 162,308 Z" fill="white" opacity="0.9"/>
+  
+  <!-- 右下：更多应用 -->
+  <rect x="276" y="276" width="148" height="148" rx="28" ry="28" fill="url(#g4)" filter="url(#glow)"/>
+  <!-- 加号图标代表可扩展 -->
+  <rect x="337" y="322" width="26" height="80" rx="13" fill="white" opacity="0.9"/>
+  <rect x="323" y="347" width="54" height="26" rx="13" fill="white" opacity="0.9"/>
+</svg>

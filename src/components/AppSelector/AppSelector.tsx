@@ -22,6 +22,19 @@ const AppSelector = () => {
             </div>
           </Link>
 
+          <Link to="/baby-name" className="app-card">
+            <div className="app-card-icon">👶</div>
+            <h2 className="app-card-title">宝宝起名</h2>
+            <p className="app-card-description">
+              智能宝宝起名助手 - AI赋能，结合八字五行、诗词典故为宝宝起好名
+            </p>
+            <div className="app-card-features">
+              <span className="feature-tag">AI起名</span>
+              <span className="feature-tag">八字五行</span>
+              <span className="feature-tag">诗词典故</span>
+            </div>
+          </Link>
+
           <Link to="/poker-master" className="app-card">
             <div className="app-card-icon">🃏</div>
             <h2 className="app-card-title">Poker Master</h2>

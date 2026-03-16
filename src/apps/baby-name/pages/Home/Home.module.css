@@ -1,0 +1,559 @@
+.home {
+  padding-bottom: 40px;
+}
+
+/* 英雄区域 */
+.heroSection {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.heroTitle {
+  font-family: var(--bn-font-display);
+  font-size: 36px;
+  color: var(--bn-primary);
+  letter-spacing: 12px;
+  margin-bottom: 8px;
+}
+
+.heroSub {
+  color: var(--bn-text-secondary);
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.heroDivider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.heroDivider span:first-child,
+.heroDivider span:last-child {
+  display: block;
+  width: 80px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--bn-border), transparent);
+}
+
+.heroDividerIcon {
+  color: var(--bn-secondary);
+  font-size: 12px;
+}
+
+/* 表单卡片 */
+.formCard {
+  background: var(--bn-bg-card);
+  border: 1px solid var(--bn-border-light);
+  border-radius: var(--bn-radius-lg);
+  padding: 32px;
+  box-shadow: var(--bn-shadow-md);
+}
+
+/* 表单区域 */
+.formSection {
+  margin-bottom: 28px;
+}
+
+.sectionLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--bn-text-primary);
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.labelIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background: var(--bn-primary);
+  color: var(--bn-secondary-light);
+  border-radius: 4px;
+  font-family: var(--bn-font-display);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.required {
+  color: var(--bn-primary-light);
+  font-size: 16px;
+}
+
+/* 文本输入 */
+.textInput {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--bn-border-light);
+  border-radius: var(--bn-radius-sm);
+  background: white;
+  color: var(--bn-text-primary);
+  font-size: 14px;
+  font-family: var(--bn-font-body);
+  transition: var(--bn-transition);
+  box-sizing: border-box;
+}
+
+.textInput:focus {
+  outline: none;
+  border-color: var(--bn-primary);
+  box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.08);
+}
+
+.textInput::placeholder {
+  color: var(--bn-text-light);
+  opacity: 0.6;
+}
+
+.inputError {
+  border-color: var(--bn-primary-light) !important;
+}
+
+.errorText {
+  display: block;
+  color: var(--bn-primary-light);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.inputLabel {
+  display: block;
+  font-size: 12px;
+  color: var(--bn-text-light);
+  margin-bottom: 4px;
+}
+
+/* 选项组 */
+.optionGroup {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.optionBtn {
+  flex: 1;
+  min-width: 100px;
+  padding: 12px 16px;
+  border: 1px solid var(--bn-border-light);
+  border-radius: var(--bn-radius-md);
+  background: white;
+  color: var(--bn-text-secondary);
+  cursor: pointer;
+  transition: var(--bn-transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.optionBtn:hover {
+  border-color: var(--bn-primary);
+  color: var(--bn-primary);
+}
+
+.optionActive {
+  background: linear-gradient(135deg, var(--bn-primary), var(--bn-primary-light));
+  color: #fff !important;
+  border-color: var(--bn-primary) !important;
+  box-shadow: 0 2px 8px rgba(139, 37, 0, 0.2);
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.optionIcon {
+  font-size: 18px;
+}
+
+.optionMain {
+  font-weight: 600;
+}
+
+.optionDesc {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* 日期行 */
+.dateRow {
+  display: flex;
+  gap: 16px;
+}
+
+.dateField {
+  flex: 1;
+}
+
+/* 风格卡片 */
+.styleGroup {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.styleCard {
+  padding: 16px 8px;
+  border: 1px solid var(--bn-border-light);
+  border-radius: var(--bn-radius-md);
+  background: white;
+  cursor: pointer;
+  transition: var(--bn-transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.styleCard:hover {
+  border-color: var(--bn-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--bn-shadow-sm);
+}
+
+.styleActive {
+  background: linear-gradient(135deg, var(--bn-primary), var(--bn-primary-light));
+  color: #fff;
+  border-color: var(--bn-primary);
+  box-shadow: 0 4px 12px rgba(139, 37, 0, 0.25);
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.styleIcon {
+  font-size: 24px;
+}
+
+.styleName {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* 五行选项 */
+.wuxingGroup {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wuxingBtn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid var(--bn-border-light);
+  background: white;
+  color: var(--bn-text-secondary);
+  font-family: var(--bn-font-display);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--bn-transition);
+}
+
+.wuxingBtn:hover {
+  border-color: var(--wx-color);
+  color: var(--wx-color);
+  transform: scale(1.1);
+}
+
+.wuxingActive {
+  background: var(--wx-color) !important;
+  border-color: var(--wx-color) !important;
+  color: #fff !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  transform: scale(1.1);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 文本域 */
+.textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--bn-border-light);
+  border-radius: var(--bn-radius-sm);
+  background: white;
+  color: var(--bn-text-primary);
+  font-size: 14px;
+  font-family: var(--bn-font-body);
+  transition: var(--bn-transition);
+  resize: vertical;
+  min-height: 80px;
+  box-sizing: border-box;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--bn-primary);
+  box-shadow: 0 0 0 3px rgba(139, 37, 0, 0.08);
+}
+
+.textarea::placeholder {
+  color: var(--bn-text-light);
+  opacity: 0.6;
+}
+
+/* 提交按钮 */
+.submitBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  margin-top: 8px;
+  border: none;
+  border-radius: var(--bn-radius-md);
+  background: linear-gradient(135deg, var(--bn-primary), var(--bn-primary-light));
+  color: #fff;
+  font-family: var(--bn-font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(139, 37, 0, 0.3);
+  transition: var(--bn-transition);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.submitBtn:hover {
+  box-shadow: 0 6px 24px rgba(139, 37, 0, 0.4);
+}
+
+.submitIcon {
+  font-family: var(--bn-font-display);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .formCard {
+    padding: 20px;
+  }
+
+  .heroTitle {
+    font-size: 28px;
+    letter-spacing: 8px;
+  }
+
+  .styleGroup {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dateRow {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .optionGroup {
+    gap: 8px;
+  }
+
+  .optionBtn {
+    min-width: 80px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+/* 聊天模式入口卡片 */
+.chatModeCard {
+  margin-top: 36px;
+  background: linear-gradient(135deg, rgba(249, 236, 230, 0.85), rgba(249, 236, 230, 0.95));
+  border: 2px dashed var(--bn-secondary);
+  border-radius: var(--bn-radius-xl);
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.chatModeCard::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(249, 243, 236, 0.3) 10px,
+    rgba(249, 243, 236, 0.3) 20px
+  );
+  animation: chatPattern 30s linear infinite;
+  z-index: -1;
+}
+
+@keyframes chatPattern {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.chatModeHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.chatModeIcon {
+  font-size: 32px;
+  background: linear-gradient(135deg, var(--bn-secondary), var(--bn-secondary-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.chatModeTitle {
+  font-family: var(--bn-font-display);
+  font-size: 24px;
+  color: var(--bn-secondary-dark);
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.chatModeBadge {
+  background: var(--bn-primary-light);
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(139, 37, 0, 0.2);
+}
+
+.chatModeDesc {
+  color: var(--bn-text-secondary);
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.chatModeDesc strong {
+  color: var(--bn-secondary-dark);
+  font-weight: 700;
+}
+
+.chatModeFeatures {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.chatModeFeature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: var(--bn-radius-lg);
+  border: 1px solid rgba(249, 236, 230, 1);
+  box-shadow: 0 4px 12px rgba(249, 236, 230, 0.6);
+  min-width: 110px;
+}
+
+.chatModeFeature:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(249, 236, 230, 0.8);
+  transition: var(--bn-transition);
+}
+
+.featureIcon {
+  font-size: 24px;
+}
+
+.chatModeFeature span:last-child {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bn-secondary-dark);
+  letter-spacing: 1px;
+}
+
+.chatModeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: var(--bn-radius-lg);
+  background: linear-gradient(135deg, var(--bn-secondary), var(--bn-secondary-light));
+  color: white;
+  font-family: var(--bn-font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(249, 236, 230, 0.8);
+  transition: var(--bn-transition);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.chatModeButton:hover {
+  background: linear-gradient(135deg, var(--bn-secondary-dark), var(--bn-secondary));
+  box-shadow: 0 6px 24px rgba(249, 236, 230, 1);
+  letter-spacing: 8px;
+}
+
+.chatModeBtnIcon {
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .chatModeCard {
+    padding: 24px 20px;
+  }
+
+  .chatModeTitle {
+    font-size: 20px;
+    letter-spacing: 3px;
+  }
+
+  .chatModeFeatures {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .chatModeFeature {
+    min-width: 90px;
+    padding: 12px;
+  }
+
+  .chatModeButton {
+    padding: 16px;
+    font-size: 16px;
+    letter-spacing: 4px;
+  }
+}

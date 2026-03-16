@@ -1,0 +1,53 @@
+/* 宝宝起名助手 — 中国风全局样式 */
+
+:root {
+  /* 中国风配色 */
+  --bn-primary: #8B2500;          /* 朱砂红 */
+  --bn-primary-light: #C04000;    /* 浅朱红 */
+  --bn-primary-dark: #5C1A00;     /* 深朱红 */
+  --bn-secondary: #B8860B;        /* 金色 */
+  --bn-secondary-light: #DAA520;  /* 浅金 */
+  --bn-accent: #2F4F4F;           /* 墨绿 */
+  --bn-accent-light: #4A6B6B;     /* 浅墨绿 */
+
+  /* 背景色 */
+  --bn-bg-primary: #FDF5E6;       /* 古宣纸色 */
+  --bn-bg-secondary: #F5E6CC;     /* 深宣纸色 */
+  --bn-bg-card: #FFFAF0;          /* 花白 */
+  --bn-bg-dark: #3C1A00;          /* 深色背景 */
+
+  /* 文字色 */
+  --bn-text-primary: #2C1810;     /* 墨色 */
+  --bn-text-secondary: #5C4033;   /* 褐色 */
+  --bn-text-light: #8B7355;       /* 浅褐 */
+  --bn-text-on-dark: #FDF5E6;     /* 暗底亮字 */
+
+  /* 边框与装饰 */
+  --bn-border: #D4A574;           /* 古铜色边框 */
+  --bn-border-light: #E8D5B7;     /* 浅边框 */
+  --bn-divider: #C9B896;          /* 分割线 */
+
+  /* 五行色 */
+  --bn-wuxing-gold: #DAA520;
+  --bn-wuxing-wood: #228B22;
+  --bn-wuxing-water: #1E90FF;
+  --bn-wuxing-fire: #DC143C;
+  --bn-wuxing-earth: #CD853F;
+
+  /* 阴影 */
+  --bn-shadow-sm: 0 1px 3px rgba(44, 24, 16, 0.1);
+  --bn-shadow-md: 0 4px 12px rgba(44, 24, 16, 0.12);
+  --bn-shadow-lg: 0 8px 24px rgba(44, 24, 16, 0.15);
+
+  /* 圆角 */
+  --bn-radius-sm: 4px;
+  --bn-radius-md: 8px;
+  --bn-radius-lg: 16px;
+
+  /* 字体 */
+  --bn-font-display: 'Noto Serif SC', 'STSong', 'SimSun', serif;
+  --bn-font-body: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+
+  /* 过渡 */
+  --bn-transition: all 0.3s ease;
+}

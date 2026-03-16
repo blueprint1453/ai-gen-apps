@@ -18,7 +18,8 @@
     "paths": {
       "@/*": ["./src/*"],
       "@color-art/*": ["./src/apps/color-art/*"],
-      "@poker-master/*": ["./src/apps/poker-master/*"]
+      "@poker-master/*": ["./src/apps/poker-master/*"],
+      "@baby-name/*": ["./src/apps/baby-name/*"]
     }
   },
   "include": ["src"],

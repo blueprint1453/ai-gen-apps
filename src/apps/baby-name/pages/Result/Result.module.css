@@ -1,0 +1,404 @@
+.result {
+  padding-bottom: 40px;
+}
+
+/* 加载状态 */
+.loadingWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+}
+
+.loadingInner {
+  margin-bottom: 24px;
+}
+
+.loadingIcon {
+  font-size: 64px;
+  display: block;
+  color: var(--bn-primary);
+}
+
+.loadingText {
+  font-family: var(--bn-font-display);
+  font-size: 20px;
+  color: var(--bn-text-primary);
+  margin-bottom: 8px;
+  letter-spacing: 3px;
+}
+
+.loadingHint {
+  color: var(--bn-text-light);
+  font-size: 14px;
+}
+
+/* 错误状态 */
+.errorWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  text-align: center;
+}
+
+.errorIcon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  color: var(--bn-primary-light);
+}
+
+.errorTitle {
+  font-family: var(--bn-font-display);
+  font-size: 22px;
+  color: var(--bn-text-primary);
+  margin-bottom: 8px;
+}
+
+.errorMsg {
+  color: var(--bn-text-secondary);
+  font-size: 14px;
+  margin-bottom: 24px;
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+.errorActions {
+  display: flex;
+  gap: 16px;
+}
+
+.retryBtn {
+  padding: 10px 28px;
+  border: none;
+  border-radius: var(--bn-radius-md);
+  background: linear-gradient(135deg, var(--bn-primary), var(--bn-primary-light));
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--bn-transition);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.retryBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--bn-shadow-md);
+}
+
+.backBtn {
+  padding: 10px 28px;
+  border: 1px solid var(--bn-border);
+  border-radius: var(--bn-radius-md);
+  background: white;
+  color: var(--bn-text-secondary);
+  font-size: 14px;
+  cursor: pointer;
+  transition: var(--bn-transition);
+}
+
+.backBtn:hover {
+  background: var(--bn-bg-secondary);
+}
+
+/* 八字分析卡片 */
+.baziCard {
+  background: linear-gradient(135deg, var(--bn-bg-dark), #4A2000);
+  border-radius: var(--bn-radius-lg);
+  padding: 24px;
+  margin-bottom: 28px;
+  border: 1px solid var(--bn-secondary);
+}
+
+.baziHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.baziHeader h3 {
+  font-family: var(--bn-font-display);
+  color: var(--bn-secondary-light);
+  font-size: 17px;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.baziIcon {
+  font-size: 22px;
+}
+
+.baziText {
+  color: var(--bn-text-on-dark);
+  font-size: 14px;
+  line-height: 1.8;
+  opacity: 0.85;
+  margin: 0;
+}
+
+/* 名字卡片列表 */
+.nameList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.nameCard {
+  background: var(--bn-bg-card);
+  border: 1px solid var(--bn-border-light);
+  border-radius: var(--bn-radius-lg);
+  padding: 28px;
+  box-shadow: var(--bn-shadow-sm);
+  transition: var(--bn-transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.nameCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--bn-primary), var(--bn-secondary), var(--bn-primary));
+}
+
+.nameCard:hover {
+  box-shadow: var(--bn-shadow-md);
+  transform: translateY(-2px);
+}
+
+/* 卡片头部 */
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.nameDisplay {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fullName {
+  font-family: var(--bn-font-display);
+  font-size: 36px;
+  color: var(--bn-primary);
+  letter-spacing: 8px;
+  margin: 0;
+}
+
+.pinyin {
+  color: var(--bn-text-light);
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.cardActions {
+  display: flex;
+  gap: 8px;
+}
+
+.favBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--bn-border-light);
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: var(--bn-transition);
+  color: var(--bn-text-light);
+}
+
+.favBtn:hover {
+  border-color: var(--bn-secondary);
+  color: var(--bn-secondary);
+}
+
+.favActive {
+  background: var(--bn-secondary) !important;
+  border-color: var(--bn-secondary) !important;
+  color: #fff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.cardBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--bn-border-light);
+  background: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: var(--bn-transition);
+}
+
+.cardBtn:hover {
+  border-color: var(--bn-primary);
+  background: var(--bn-bg-secondary);
+}
+
+/* 内容区域 */
+.section {
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bn-text-light);
+  margin: 0 0 8px;
+  letter-spacing: 1px;
+}
+
+.sectionText {
+  font-size: 14px;
+  color: var(--bn-text-secondary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* 诗词出处 */
+.poemWrap {
+  background: var(--bn-bg-secondary);
+  border-left: 3px solid var(--bn-secondary);
+  padding: 12px 16px;
+  border-radius: 0 var(--bn-radius-sm) var(--bn-radius-sm) 0;
+}
+
+.poemLine {
+  font-family: var(--bn-font-display);
+  font-size: 15px;
+  color: var(--bn-text-primary);
+  margin: 0 0 6px;
+  line-height: 1.6;
+}
+
+.poemSource {
+  font-size: 12px;
+  color: var(--bn-text-light);
+  margin: 0;
+  text-align: right;
+}
+
+/* 笔画 & 声调 */
+.metaRow {
+  display: flex;
+  gap: 24px;
+  padding: 12px 0;
+  border-top: 1px dashed var(--bn-border-light);
+  margin-top: 8px;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.metaLabel {
+  font-size: 12px;
+  color: var(--bn-text-light);
+  background: var(--bn-bg-secondary);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.metaValue {
+  font-size: 13px;
+  color: var(--bn-text-secondary);
+}
+
+.toneAnalysis {
+  font-size: 13px;
+  color: var(--bn-text-light);
+  margin: 6px 0 0;
+  line-height: 1.6;
+}
+
+/* 底部操作 */
+.bottomActions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--bn-border-light);
+}
+
+.regenerateBtn {
+  padding: 14px 36px;
+  border: none;
+  border-radius: var(--bn-radius-md);
+  background: linear-gradient(135deg, var(--bn-primary), var(--bn-primary-light));
+  color: #fff;
+  font-family: var(--bn-font-display);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(139, 37, 0, 0.3);
+  transition: var(--bn-transition);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.regenerateBtn:hover {
+  box-shadow: 0 6px 24px rgba(139, 37, 0, 0.4);
+}
+
+.goBackBtn {
+  padding: 14px 28px;
+  border: 1px solid var(--bn-border);
+  border-radius: var(--bn-radius-md);
+  background: white;
+  color: var(--bn-text-secondary);
+  font-size: 14px;
+  cursor: pointer;
+  transition: var(--bn-transition);
+}
+
+.goBackBtn:hover {
+  background: var(--bn-bg-secondary);
+  border-color: var(--bn-primary);
+  color: var(--bn-primary);
+}
+
+@media (max-width: 768px) {
+  .nameCard {
+    padding: 20px;
+  }
+
+  .fullName {
+    font-size: 28px;
+    letter-spacing: 6px;
+  }
+
+  .metaRow {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .bottomActions {
+    flex-direction: column;
+  }
+
+  .regenerateBtn,
+  .goBackBtn {
+    width: 100%;
+    text-align: center;
+  }
+}
